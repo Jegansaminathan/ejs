@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            width: 100%;
+            background-color: #FAF3E1;
+            padding: 5px 20px 0px 20px;
+            font-size: large;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        form{
+            border-radius: 15px;
+            width: 40%;
+            height: 70vh;
+            background-color: burlywood;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+            padding: 50px;
+        }
+        input{
+            width: 200px;
+            height: 40px;
+            border: none;
+            padding: 8px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <%- include ('nav')%>
+    <% if (msg){%>
+        <p><%=msg %></p>
+    <%}%>
+    <form action="/add" method="post" enctype="multipart/form-data">
+        <input type="text" name="_id" placeholder="bookid"/>
+        <input type="text" name="title" placeholder="title"/>
+        <input type="number" name="pubyear" placeholder="published year"/>
+        <input type="number" name="price" placeholder="price"/>
+        <input type="number" name="pages" placeholder="pages"/>
+        <input type="number" name="pubid" placeholder="publisher id">
+        <input type="file" name="img">
+        <input type="submit" value="submit">
+    </form>
+</body>
+</html>

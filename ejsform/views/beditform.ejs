@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <form action="/upd" method="post">
+        <input type="text" name="_id"  readonly placeholder="bookid" value="<%= edata._id %>" />
+        <input type="text" name="title" placeholder="title" value="<%= edata.title %>" />
+        <input type="number" name="pubyear" placeholder="published year" value="<%= edata.pubyear %>" />
+        <input type="number" name="price" placeholder="price" value="<%= edata.price %>" />
+        <input type="number" name="pages" placeholder="pages" value="<%= edata.pages %>" />
+        <input type="number" name="pubid" placeholder="publisher id" value="<%= edata.pubid %>" >
+        <input type="submit" value="update">
+    </form>
+</body>
+</html>
